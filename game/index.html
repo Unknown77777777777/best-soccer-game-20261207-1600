@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAYElEQVR4nGMQkND7jwsrqOiAMT41DLg0/f79BQXjMowBXTO6RmwGYTWAGM3YDGEgVTO6IXgNwBUeGAbg04zPELAB+EKckCEgMcoNoNgLVAlEiqOR4oRElaRMlcxETnYGAC1jmn9XEslRAAAAAElFTkSuQmCC">
+<title>Floodlight Derby: Lantern Lane Cup</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0b1020;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  canvas {
+    display: block;
+    background: #10182e;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Floodlight Derby soccer game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
